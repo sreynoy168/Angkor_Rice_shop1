@@ -1,0 +1,16 @@
+
+CREATE TABLE admin (
+id INT AUTO_INCREMENT PRIMARY KEY,
+username VARCHAR(50),
+password TEXT
+);
+
+INSERT INTO admin(username,password) VALUES
+('admin','$2y$10$yU0zZJ6S5N4dO3yF3GJcXOkYqXzKc8lFJXEd5pZrZzQ2FqXH7q0b2');
+
+CREATE TABLE products (
+id INT AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(100),
+price DECIMAL(10,2),
+image TEXT
+);

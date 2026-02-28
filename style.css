@@ -1,0 +1,362 @@
+         /* --- ១. ការកំណត់ទូទៅ (Global Styles) --- */
+        :root {
+            --primary-green: #1b3022;
+            --accent-brown: #543d31;
+            --gold-touch: #b58e58;
+            --text-dark: #333;
+            --bg-light: #fcfcfc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #fff;
+        }
+
+        a { text-decoration: none; transition: 0.3s; }
+        ul { list-style: none; }
+
+        /* --- ២. Navigation Bar --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 8%;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            color: #2d4a22;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+
+        .logo i { margin-right: 10px; font-size: 24px; color: var(--gold-touch); }
+
+        .nav-links { display: flex; gap: 25px; }
+        .nav-links a { color: var(--text-dark); font-size: 14px; font-weight: 500; }
+        .nav-links a:hover { color: var(--gold-touch); }
+
+        .nav-icons { display: flex; align-items: center; gap: 20px; }
+        .nav-icons i { cursor: pointer; font-size: 18px; }
+        
+        .login-btn {
+            background: var(--accent-brown);
+            color: white !important;
+            padding: 8px 18px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .login-btn:hover { background: #3e2d24; }
+
+        /* --- ៣. Hero Section --- */
+        .hero {
+            background-color: var(--primary-green);
+            height: 550px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-icon {
+            border: 2px solid rgba(255,255,255,0.5);
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            max-width: 850px;
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            opacity: 0.8;
+            margin-bottom: 35px;
+            max-width: 600px;
+        }
+
+        .cta-btn {
+            background: var(--accent-brown);
+            color: white;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        /* --- ៤. Features Section --- */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            padding: 70px 10%;
+            background: white;
+            flex-wrap: wrap;
+        }
+
+        .feature-item {
+            text-align: center;
+            max-width: 280px;
+        }
+
+        .feature-item i {
+            font-size: 35px;
+            color: #2d4a22;
+            margin-bottom: 20px;
+        }
+
+        .feature-item h4 {
+            margin-bottom: 12px;
+            color: var(--primary-green);
+            font-size: 18px;
+        }
+
+        .feature-item p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* --- ៥. Product Collection Section --- */
+        .collection {
+            padding: 80px 5%;
+            text-align: center;
+            background-color: var(--bg-light);
+        }
+
+        .collection h2 {
+            color: var(--primary-green);
+            font-size: 32px;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .product-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .product-card {
+            background: white;
+            width: 320px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: 0.4s;
+        }
+
+        .product-card:hover { transform: translateY(-10px); }
+
+        .card-header {
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            font-weight: bold;
+            color: var(--primary-green);
+        }
+
+        /* ពណ៌តាមកាតនីមួយៗ */
+        .jasmine { background-color: #f1e69d; }
+        .sticky { background-color: #9df19d; }
+        .brown { background-color: #d1b48c; }
+
+        .card-body { padding: 30px; }
+        .card-body h3 { font-size: 20px; margin-bottom: 10px; }
+        .card-body p { font-size: 14px; color: #777; margin-bottom: 20px; height: 40px; }
+        
+        .price {
+            display: block;
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-green);
+            margin-bottom: 25px;
+        }
+
+        .add-to-cart-btn {
+            background-color: var(--accent-brown);
+            color: white;
+            border: none;
+            padding: 14px;
+            width: 100%;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .add-to-cart-btn:hover { background-color: #3e2d24; }
+
+
+        /*****/
+        /* GRID */
+.shop-container {
+    padding: 50px 8%;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    border: 1px solid #eee;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-img {
+    height: 200px;
+    background: #f3f3f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.price {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--primary-green);
+    margin-bottom: 15px;
+}
+
+.add-to-cart-btn {
+    background-color: var(--accent-brown);
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #3e2d24;
+}
+
+
+
+        
+
+        /* --- ៦. Extended Footer --- */
+        /* footer {
+            background-color: var(--primary-green);
+            color: #fff;
+            padding: 80px 8% 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 50px;
+        }
+
+        .footer-col h3 {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: #f1e69d;
+            position: relative;
+        }
+
+        .footer-col p { font-size: 14px; opacity: 0.8; margin-bottom: 20px; }
+
+        .footer-links li { margin-bottom: 12px; }
+        .footer-links a { color: #ccc; font-size: 14px; }
+        .footer-links a:hover { color: #fff; padding-left: 5px; }
+
+        .social-icons { display: flex; gap: 15px; }
+        .social-icons a {
+            width: 38px;
+            height: 38px;
+            background: rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: white;
+        }
+        .social-icons a:hover { background: var(--gold-touch); }
+
+        .newsletter input {
+            padding: 12px;
+            width: 70%;
+            border: none;
+            border-radius: 4px 0 0 4px;
+        }
+        .newsletter button {
+            padding: 12px 15px;
+            border: none;
+            background: var(--gold-touch);
+            color: white;
+            cursor: pointer;
+            border-radius: 0 4px 4px 0;
+            font-weight: bold;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            font-size: 13px;
+            opacity: 0.6;
+        }
+     */
